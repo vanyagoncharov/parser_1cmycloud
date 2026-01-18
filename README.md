@@ -135,7 +135,7 @@ python reorganize_folders.py
 
 ```bash
 # 1. Парсинг (с ручным входом!)
-python parser.py --url https://1cmycloud.com/console/help/element/8.1/docs/topics/1c-element-overview/ --username +79168704546 --password duMX9cW6 --use-selenium --visible-browser --save-by-pages --max-pages 500 --pages-dir ManualDevelop
+python parser.py --url https://1cmycloud.com/console/help/element/8.1/docs/topics/1c-element-overview/ --username username --password password --use-selenium --visible-browser --save-by-pages --max-pages 500 --pages-dir ManualDevelop
 
 # 2. Удаление номеров из имен папок
 python remove_page_numbers.py ManualDevelop --apply
@@ -148,7 +148,7 @@ python delete_html_files.py ManualDevelop --apply
 
 ```bash
 # 1. Парсинг (с ручным входом!)
-python "parser stdlib.py" --url https://1cmycloud.com/console/help/element/8.1/docs/stdlib/element/ --username +79168704546 --password duMX9cW6 --use-selenium --visible-browser --save-by-pages --max-pages 5000 --pages-dir StdLib
+python "parser stdlib.py" --url https://1cmycloud.com/console/help/element/8.1/docs/stdlib/element/ --username username --password password  --use-selenium --visible-browser --save-by-pages --max-pages 5000 --pages-dir StdLib
 
 # 2. Реорганизация по иерархии
 python reorganize_folders.py
