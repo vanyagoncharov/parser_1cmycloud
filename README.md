@@ -1,5 +1,9 @@
 # Парсеры документации 1С:Предприятие.Элемент
 
+Публикация на Infostart: [Парсеры документации 1С:Предприятие.Элемент](https://infostart.ru/1c/articles/2574543/)
+
+![Infostart](https://infostart.ru/bitrix/templates/sandbox_empty/assets/tpl/abo/img/logo.svg)
+
 Два парсера для сбора документации с сайта 1cmycloud.com:
 - `parser.py` - для парсинга "Руководства разработчика" (иерархическое меню)
 - `parser stdlib.py` - для парсинга "Стандартной библиотеки" (плоская структура)
@@ -157,3 +161,4 @@ python reorganize_folders.py
 python remove_page_numbers.py StdLib --apply
 python delete_html_files.py StdLib --apply
 ```
+
